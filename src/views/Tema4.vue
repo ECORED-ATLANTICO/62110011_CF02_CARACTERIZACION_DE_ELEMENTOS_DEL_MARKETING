@@ -343,9 +343,9 @@
             .col-sm-8.col-lg-7
               p A continuación, lo invitamos a consultar el siguiente pódcast:
               TarjetaAudio.mb-3(
-                texto="Medir para crecer: indicadores, inteligencia artificial y decisiones de <em>marketing</em>"
+                texto="De clientes a comunidades: estrategias que impulsan el crecimiento empresarial"
                 tiempo
-                :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
+                :audio="require_src('@/assets/curso/podcast/62110011_CF02_Podcast_01.mp3')"
                 @audio-hover="mostrarIndicadorTarjetaAudio = false")
             .col-8.col-sm-4
               figure

@@ -320,7 +320,7 @@
               TarjetaAudio.mb-3(
                 texto="Medir para crecer: indicadores, inteligencia artificial y decisiones de <em>marketing</em>"
                 tiempo
-                :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
+                :audio="require_src('@/assets/curso/podcast/62110011_CF02_Podcast_02.mp3')"
                 @audio-hover="mostrarIndicadorTarjetaAudio = false")
             .col-8.col-sm-4
               figure
