@@ -317,11 +317,11 @@
           .row.align-items-center.justify-content-center
             .col-sm-8.col-lg-7
               p A continuación, lo invitamos a consultar el siguiente pódcast:
-              TarjetaAudio.mb-3(
+              TarjetaAudio.color-acento-contenido.bg-color-white.mb-3(
                 texto="Medir para crecer: indicadores, inteligencia artificial y decisiones de <em>marketing</em>"
                 tiempo
-                :audio="require_src('@/assets/curso/podcast/62110011_CF02_Podcast_02.mp3')"
-                @audio-hover="mostrarIndicadorTarjetaAudio = false")
+                :audio="require_src('../assets/curso/podcast/62110011_CF02_Podcast_02.mp3')"
+              )
             .col-8.col-sm-4
               figure
                 img.imgw-330(src="@/assets/curso/common/mic.png", alt="")

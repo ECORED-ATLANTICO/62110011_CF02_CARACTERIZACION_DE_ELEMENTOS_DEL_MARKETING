@@ -133,7 +133,7 @@
           div(titulo="Implementación y comunicación de marca")
             p Promueve el reconocimiento de la marca mediante estrategias publicitarias, promociones y experiencias que conectan con los consumidores.  
             p #[strong Ejemplo]: una empresa de café realiza degustaciones y campañas digitales para dar a conocer sus productos. 
-          div(titulo="Seguimiento, evaluación y mejora marca")
+          div(titulo="Seguimiento, evaluación y mejora de marca")
             p Mide el reconocimiento, la reputación y la satisfacción de los clientes para identificar oportunidades de mejora.  
             p #[strong Ejemplo]: una empresa de café realiza encuestas para evaluar la percepción de su marca y ajustar sus estrategias. 
 

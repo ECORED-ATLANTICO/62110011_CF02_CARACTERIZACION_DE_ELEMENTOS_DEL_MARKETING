@@ -280,7 +280,7 @@
             .p-4.py-5
               .row.justify-content-between.align-items-center
                 .col.mb-3.mb-sm-0
-                  h4.mb-2 Propuesta de valor: cómo es el secreto para enamorar clientes
+                  h4.mb-2 Propuesta de valor: ¿cómo es el secreto para enamorar clientes?
                   p.mb-0 Para ampliar este tema, se recomienda consultar el siguiente artículo, el cual explica qué es una propuesta de valor, sus principales elementos y cómo diseñarla para responder a las necesidades del cliente y diferenciar una organización en el mercado. 
                 .col-sm-auto
                   a.boton.color-acento-botones(href='https://www.tiendanube.com/blog/que-es-una-propuesta-de-valor/' target="_blank")

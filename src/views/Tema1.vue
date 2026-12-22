@@ -11,7 +11,7 @@
     .row.justify-content-center.z-2
       .col-lg-10.p-4(data-aos="fade-down")
         div.banner-text.shadow.mb-3
-          p.mb-0 Comprender Las organizaciones enfrentan mercados dinámicos donde las necesidades de los consumidores, la competencia y los avances tecnológicos evolucionan constantemente. En este contexto, la ideación y la innovación constituyen procesos fundamentales para identificar oportunidades, desarrollar propuestas de valor y fortalecer las estrategias de #[em marketing]. 
+          p.mb-0 Las organizaciones enfrentan mercados dinámicos donde las necesidades de los consumidores, la competencia y los avances tecnológicos evolucionan constantemente. En este contexto, la ideación y la innovación constituyen procesos fundamentales para identificar oportunidades, desarrollar propuestas de valor y fortalecer las estrategias de #[em marketing]. 
 
     .row.justify-content-center
       .col-xl-10
@@ -105,7 +105,7 @@
       .row.justify-content-center.align-items-center
         .col-lg
           .p-4
-            p.mb-0 El proceso de ideación comprende una serie de etapas que permiten transformar una necesidad identificada en una propuesta con potencial de desarrollo. Generalmente inicia con la identificación del problema o la oportunidad, continúa con la generación de alternativas, la evaluación de las ideas y finaliza con la selección de la propuesta más viable para su desarrollo. Durante este proceso se consideran aspectos como: 
+            p.mb-0 El proceso de ideación comprende una serie de etapas que permiten transformar una necesidad identificada en una propuesta con potencial de desarrollo. Generalmente, inicia con la identificación del problema o la oportunidad, continúa con la generación de alternativas, la evaluación de las ideas y finaliza con la selección de la propuesta más viable para su desarrollo. Durante este proceso se consideran aspectos como: 
         .col-lg-auto
           figure
             img(src='@/assets/curso/tema1/9.png', alt='')
@@ -171,7 +171,7 @@
     #t_1_5.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 1.5 Componentes de la innovación 
 
-    p.mb-5 La innovación integra diferentes componentes que actúan de manera complementaria para generar soluciones exitosas. Entre ellos se destacan 
+    p.mb-5 La innovación integra diferentes componentes que actúan de manera complementaria para generar soluciones exitosas. Entre ellos se destacan:
 
     .row.justify-content-center
       .col-xl-11

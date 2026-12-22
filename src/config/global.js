@@ -377,7 +377,7 @@ export default {
     {
       referencia:
         'Kotler, P., Kartajaya, H., & Setiawan, I. (2021). <em>Marketing</em> 5.0: Tecnología para la humanidad. LID Editorial.',
-      link: 'https://books.google.com.co/books?id=IWdEEAAAQBAJ&printsec=frontcover&hl=es&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false',
+      link: '',
     },
     {
       referencia:

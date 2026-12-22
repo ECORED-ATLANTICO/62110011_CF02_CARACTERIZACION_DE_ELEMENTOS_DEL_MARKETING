@@ -44,7 +44,7 @@
           figure
             img.imgw-60.mb-4.mb-lg-0(src="@/assets/curso/tema4/4.png", alt="" data-aos="zoom-in-down")
         .col-lg-10.col-xl-11
-          p.mb-0 El #[em marketing] digital integra estrategias, herramientas y procesos que permiten a las empresas comprender el comportamiento de los consumidores en entornos digitales, establecer una comunicación efectiva y ofrecer experiencias personalizadas. Su aplicación facilita la identificación de oportunidades comerciales, la evaluación de resultados y el mejoramiento de las acciones de mercadeo para fortalecer la relación con los clientes. A continuación, se presenta los componentes que hacen parte del #[em marketing] digital: 
+          p.mb-0 El #[em marketing] digital integra estrategias, herramientas y procesos que permiten a las empresas comprender el comportamiento de los consumidores en entornos digitales, establecer una comunicación efectiva y ofrecer experiencias personalizadas. Su aplicación facilita la identificación de oportunidades comerciales, la evaluación de resultados y el mejoramiento de las acciones de mercadeo para fortalecer la relación con los clientes. A continuación, se presentan los componentes que hacen parte del #[em marketing] digital: 
     
     .row.justify-content-center.align-items-center.mb-4
       .col-lg-9
@@ -87,33 +87,44 @@
 
     p.mb-4 Entre las principales estrategias se destacan: 
 
-    .row.justify-content-center.align-items-stretch.mb-4
-      .col-sm-6.col-lg-4.col-xl-3.mb-4.mb-xl-0
-        .tarjetas-up__content.p-2.d-flex.align-items-center.h-100(@mouseover="mostrarIndicador = false")
-          .indicador--hover(v-if="mostrarIndicador")
-          .tarjetas-up__content__image: img(src='@/assets/curso/tema4/7.png')
-          .p-4.p-lg-2.py-lg-3
-            h5.mb-0 Atracción
+    .row.justify-content-center.mb-5
+      .col-md-9.col-lg-5.mb-4
+        .crd_hover_txt(data-aos="flip-left").tarjeta
+          .crd_hover_txt--img
+            figure
+              img(src="@/assets/curso/tema4/7.png", alt="alt")
+          .crd_hover_txt--body
+            h4.mb-3 Atracción
             p.mb-0 Generación de contenido relevante y de valor que responda a las necesidades e intereses del público objetivo, con el fin de captar tráfico cualificado hacia los canales digitales de la organización y aumentar la visibilidad de la marca 
-      .col-sm-6.col-lg-4.col-xl-3.mb-4.mb-xl-0
-        .tarjetas-up__content.p-2.d-flex.align-items-center.h-100
-          .tarjetas-up__content__image: img(src='@/assets/curso/tema4/8.png')
-          .p-4.p-lg-2.py-lg-3
-            h5.mb-0 Posicionamiento digital
-            p.mb-0 Fortalecimiento de la presencia en buscadores y redes sociales mediante optimización de contenido, uso estratégico de palabras clave y coherencia en la identidad digital, con el propósito de mejorar la recordación y autoridad de marca. 
-      .col-sm-6.col-lg-4.col-xl-3.mb-4.mb-xl-0
-        .tarjetas-up__content.p-2.d-flex.align-items-center.h-100
-          .tarjetas-up__content__image: img(src='@/assets/curso/tema4/9.png')
-          .p-4.p-lg-2.py-lg-3
-            h5.mb-0 Conversión
+    
+      .col-md-9.col-lg-5.mb-4
+        .crd_hover_txt(data-aos="flip-left").tarjeta
+          .crd_hover_txt--img
+            figure
+              img(src="@/assets/curso/tema4/8.png", alt="alt")
+          .crd_hover_txt--body
+            h4.mb-3 Posicionamiento digita
+            p.mb-0 Fortalecimiento de la presencia en buscadores y redes sociales mediante optimización de contenido, uso estratégico de palabras clave y coherencia en la identidad digital, con el propósito de mejorar la recordación y autoridad de marca.
+    
+      .col-md-9.col-lg-5.mb-4
+        .crd_hover_txt(data-aos="flip-left").tarjeta
+          .crd_hover_txt--img
+            figure
+              img(src="@/assets/curso/tema4/9.png", alt="alt")
+          .crd_hover_txt--body
+            h4.mb-3 Conversión
             p.mb-0 Diseño de embudos digitales estructurados que guíen al usuario desde el interés inicial hasta la acción deseada, utilizando llamados a la acción, páginas optimizadas y ofertas específicas para transformar visitantes en clientes. 
-      .col-sm-6.col-lg-4.col-xl-3.mb-4.mb-xl-0
-        .tarjetas-up__content.p-2.d-flex.align-items-center.h-100
-          .tarjetas-up__content__image: img(src='@/assets/curso/tema4/10.png')
-          .p-4.p-lg-2.py-lg-3
-            h5.mb-0 Fidelización
+      
+      .col-md-9.col-lg-5.mb-4
+        .crd_hover_txt(data-aos="flip-left").tarjeta
+          .crd_hover_txt--img
+            figure
+              img(src="@/assets/curso/tema4/10.png", alt="alt")
+          .crd_hover_txt--body
+            h4.mb-3 Fidelización
             p.mb-0 Mantenimiento de relaciones a largo plazo mediante comunicación constante, contenido personalizado y beneficios exclusivos que incrementen la satisfacción, recompra y recomendación de la marca. 
 
+    
     .row.justify-content-center.mb-4
       .col-xl-10
         .tarjeta-avatar-b.align-items-center
@@ -342,14 +353,16 @@
           .row.align-items-center.justify-content-center
             .col-sm-8.col-lg-7
               p A continuación, lo invitamos a consultar el siguiente pódcast:
-              TarjetaAudio.mb-3(
+              TarjetaAudio.color-acento-contenido.bg-color-white.mb-3(
                 texto="De clientes a comunidades: estrategias que impulsan el crecimiento empresarial"
                 tiempo
-                :audio="require_src('@/assets/curso/podcast/62110011_CF02_Podcast_01.mp3')"
-                @audio-hover="mostrarIndicadorTarjetaAudio = false")
+                :audio="require_src('../assets/curso/podcast/62110011_CF02_Podcast_01.mp3')"
+              )
             .col-8.col-sm-4
               figure
                 img.imgw-330(src="@/assets/curso/common/mic.png", alt="")
+
+
 
 </template>
 
