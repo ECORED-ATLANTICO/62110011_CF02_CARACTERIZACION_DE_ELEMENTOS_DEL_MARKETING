@@ -103,7 +103,7 @@
             figure
               img(src="@/assets/curso/tema4/8.png", alt="alt")
           .crd_hover_txt--body
-            h4.mb-3 Posicionamiento digita
+            h4.mb-3 Posicionamiento digital
             p.mb-0 Fortalecimiento de la presencia en buscadores y redes sociales mediante optimización de contenido, uso estratégico de palabras clave y coherencia en la identidad digital, con el propósito de mejorar la recordación y autoridad de marca.
     
       .col-md-9.col-lg-5.mb-4
